@@ -1,0 +1,6 @@
+repository = "https://github.com/sillage-sun/agent-gui-plugin"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/sillage-sun/agent-gui-plugin/releases/download/v0.2.1/sillage-sun.agent-gui-0.2.1.oiplugin"
+sha256 = "b8f303de80dc16645fbf1d9c9a44dea0b87bcbb08e105830403550c726a3f7a2"
